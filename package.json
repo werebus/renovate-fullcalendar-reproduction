@@ -4,6 +4,7 @@
   "license": "AGPL-3.0",
   "author": "Matt Moretti",
   "dependencies": {
+    "@fullcalendar/google-calendar": "^7.0.0",
     "fullcalendar": "^7.0.0"
   }
 }
