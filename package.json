@@ -1,0 +1,9 @@
+{
+  "name": "renovate-fullcalendar-reproduction",
+  "version": "1.0.0",
+  "license": "AGPL-3.0",
+  "author": "Matt Moretti",
+  "dependencies": {
+    "fullcalendar": "^7.0.0"
+  }
+}
